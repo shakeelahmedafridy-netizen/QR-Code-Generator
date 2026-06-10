@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fast, professional QR code generator for URLs, text, and contact information.">
+    <meta name="theme-color" content="#2563eb">
+    <title>QR Code Generator - Fast & Professional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Enable dark mode">🌙</button>
+
+    <div class="card">
+        <header class="card-header">
+            <div>
+                <h1>QR Code Generator</h1>
+                <p class="subtitle">Create beautiful QR codes instantly for URLs, text, and contact info.</p>
+            </div>
+        </header>
+
+        <main>
+            <form class="form" id="qr-form">
+                <label for="qr-input">Enter Text or URL:</label>
+                <input 
+                    type="text" 
+                    id="qr-input" 
+                    placeholder="https://example.com or any text" 
+                    autocomplete="off"
+                    aria-label="QR code input"
+                >
+                <button type="button" id="generate-btn">Generate QR Code</button>
+            </form>
+
+            <div id="qr-box" class="hidden">
+                <p class="qr-title">Your QR Code</p>
+                <img src="" id="qr-image" alt="Generated QR Code">
+                <a id="download-btn" class="download-btn" download="qr-code.png">Download QR Code</a>
+                <p class="qr-note">Right-click to save or scan directly from the screen.</p>
+            </div>
+        </main>
+
+        <footer class="footer">Developed by <strong>Shakeel Ahmed</strong></footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
